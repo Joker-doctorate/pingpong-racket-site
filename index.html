@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>乒乓球拍装备库</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#home" data-view-link="home" aria-label="返回主页">
+        <span class="brand-mark"></span>
+        <span>乒乓球拍装备库</span>
+      </a>
+      <nav class="main-nav" aria-label="主要导航">
+        <button class="nav-link active" type="button" data-view-link="home">主页</button>
+        <button class="nav-link" type="button" data-view-link="blades">底板</button>
+        <button class="nav-link" type="button" data-view-link="rubbers">胶皮</button>
+        <button class="nav-link" type="button" data-view-link="care">护理</button>
+        <button class="nav-link" type="button" data-view-link="players">著名运动员配置</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="view active" id="home" aria-labelledby="home-title">
+        <div class="hero">
+          <div class="hero-carousel" id="homeCarousel"></div>
+          <div class="carousel-controls" aria-label="主页轮播控制">
+            <button class="icon-btn" type="button" data-carousel="home" data-dir="-1" aria-label="上一张">‹</button>
+            <div class="dots" id="homeDots" aria-label="主页轮播分页"></div>
+            <button class="icon-btn" type="button" data-carousel="home" data-dir="1" aria-label="下一张">›</button>
+          </div>
+        </div>
+
+        <section class="content-band">
+          <div class="section-heading">
+            <p class="eyebrow">Equipment Knowledge</p>
+            <h1 id="home-title">从赛事、打法到器材，快速认识一支球拍</h1>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-item">
+              <h2>赛事观察</h2>
+              <p>关注世界乒乓球锦标赛、世界杯、WTT 系列赛等高水平赛事，理解选手为什么选择不同速度和控制取向的器材。</p>
+            </article>
+            <article class="feature-item">
+              <h2>运动员风格</h2>
+              <p>进攻、相持、防守、近台快攻和中远台弧圈打法，对底板形变、胶皮硬度和摩擦表现都有不同要求。</p>
+            </article>
+            <article class="feature-item">
+              <h2>选拍逻辑</h2>
+              <p>先确定预算和打法，再比较底板材质、弹力、持球感，以及胶皮的摩擦、弹性和正反手适配。</p>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <section class="view" id="blades" aria-labelledby="blades-title">
+        <section class="catalog-layout">
+          <aside class="filters" aria-label="底板筛选">
+            <p class="eyebrow">Blade Filter</p>
+            <h1 id="blades-title">有名底板</h1>
+            <label>
+              价格上限
+              <input type="range" id="bladePrice" min="300" max="2500" step="100" value="2500" />
+              <span class="range-value" id="bladePriceValue">¥2500</span>
+            </label>
+            <label>
+              弹力
+              <select id="bladeBounce">
+                <option value="all">不限</option>
+                <option value="中等">中等</option>
+                <option value="较高">较高</option>
+                <option value="高">高</option>
+              </select>
+            </label>
+            <label>
+              材质
+              <select id="bladeMaterial">
+                <option value="all">不限</option>
+                <option value="纯木">纯木</option>
+                <option value="内置芳碳">内置芳碳</option>
+                <option value="外置芳碳">外置芳碳</option>
+                <option value="碳素">碳素</option>
+              </select>
+            </label>
+          </aside>
+          <div class="catalog-stage">
+            <div class="catalog-topline">
+              <p id="bladeCount"></p>
+              <div class="carousel-controls compact">
+                <button class="icon-btn" type="button" data-carousel="blade" data-dir="-1" aria-label="上一张">‹</button>
+                <button class="icon-btn" type="button" data-carousel="blade" data-dir="1" aria-label="下一张">›</button>
+              </div>
+            </div>
+            <div class="product-carousel" id="bladeCarousel"></div>
+          </div>
+        </section>
+      </section>
+
+      <section class="view" id="rubbers" aria-labelledby="rubbers-title">
+        <section class="catalog-layout">
+          <aside class="filters" aria-label="胶皮筛选">
+            <p class="eyebrow">Rubber Filter</p>
+            <h1 id="rubbers-title">热门胶皮</h1>
+            <label>
+              价格上限
+              <input type="range" id="rubberPrice" min="100" max="900" step="50" value="900" />
+              <span class="range-value" id="rubberPriceValue">¥900</span>
+            </label>
+            <label>
+              弹力
+              <select id="rubberBounce">
+                <option value="all">不限</option>
+                <option value="中等">中等</option>
+                <option value="较高">较高</option>
+                <option value="高">高</option>
+              </select>
+            </label>
+            <label>
+              摩擦力
+              <select id="rubberFriction">
+                <option value="all">不限</option>
+                <option value="强">强</option>
+                <option value="很强">很强</option>
+                <option value="极强">极强</option>
+              </select>
+            </label>
+            <label>
+              正反手
+              <select id="rubberSide">
+                <option value="all">不限</option>
+                <option value="正手">正手</option>
+                <option value="反手">反手</option>
+                <option value="正反手皆可">正反手皆可</option>
+              </select>
+            </label>
+          </aside>
+          <div class="catalog-stage">
+            <div class="catalog-topline">
+              <p id="rubberCount"></p>
+              <div class="carousel-controls compact">
+                <button class="icon-btn" type="button" data-carousel="rubber" data-dir="-1" aria-label="上一张">‹</button>
+                <button class="icon-btn" type="button" data-carousel="rubber" data-dir="1" aria-label="下一张">›</button>
+              </div>
+            </div>
+            <div class="product-carousel" id="rubberCarousel"></div>
+          </div>
+        </section>
+      </section>
+
+      <section class="view" id="care" aria-labelledby="care-title">
+        <article class="manual">
+          <p class="eyebrow">Care Manual</p>
+          <h1 id="care-title">乒乓球拍护理教学手册</h1>
+          <figure class="manual-cover">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Table_tennis_sandwich_rubber.jpg" alt="乒乓球胶皮与球拍护理参考图" />
+          </figure>
+          <div class="manual-grid">
+            <section>
+              <h2>1. 打完球后先清洁</h2>
+              <p>用专用清洁剂或微湿海绵轻轻擦拭胶皮表面，方向从拍柄向拍头推开。不要用酒精、洗洁精或强力溶剂，它们会让胶皮表面变干、失去粘性。</p>
+            </section>
+            <section>
+              <h2>2. 贴好保护膜</h2>
+              <p>胶皮表面完全干燥后贴保护膜，粘性胶皮用高贴合保护膜，涩性胶皮可用普通保护膜。贴膜时从一侧慢慢压过去，减少气泡和灰尘。</p>
+            </section>
+            <section>
+              <h2>3. 控制存放环境</h2>
+              <p>球拍应放在拍套中，避免阳光直晒、高温车内和潮湿角落。长期受热会让海绵老化，潮湿环境也可能使底板边缘吸水变形。</p>
+            </section>
+            <section>
+              <h2>4. 保护底板边缘</h2>
+              <p>底板边缘容易磕碰，可贴护边条。若边缘有轻微毛刺，用细砂纸顺着木纹轻磨；若出现开裂，不要继续暴力撕胶，应先软化胶层再处理。</p>
+            </section>
+            <section>
+              <h2>5. 换胶皮的注意事项</h2>
+              <p>撕胶皮时从拍肩处慢慢拉起，角度尽量小，避免把底板表层木纤维带起。新胶皮刷胶后等胶层透明再粘贴，压实后沿板型裁剪。</p>
+            </section>
+            <section>
+              <h2>6. 简单判断是否该更换</h2>
+              <p>如果胶皮表面明显打滑、吃球时间变短、海绵塌陷，或底板出现影响手感的结构损伤，就需要考虑更换。普通训练频率下，胶皮通常比底板更早进入衰减期。</p>
+            </section>
+          </div>
+        </article>
+      </section>
+
+      <section class="view" id="players" aria-labelledby="players-title">
+        <section class="players">
+          <div class="section-heading">
+            <p class="eyebrow">Pro Setup</p>
+            <h1 id="players-title">著名运动员配置参考</h1>
+            <p>职业选手器材会随赞助、版本和赛季调整，以下作为了解打法与器材关系的参考。</p>
+          </div>
+          <div class="player-grid" id="playerGrid"></div>
+        </section>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
