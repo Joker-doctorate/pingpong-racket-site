@@ -2,32 +2,38 @@ const homeSlides = [
   {
     title: "世界赛场上的速度与旋转",
     text: "高水平赛事把底板支撑、胶皮抓球和运动员步法放在同一张桌上观察。看懂器材，比赛会更好看。",
-    image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/2012_Summer_Olympics_Men%27s_Team_Table_Tennis_Final_2.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/e/e2/2012_Summer_Olympics_Men%27s_Team_Table_Tennis_Final_2.jpg",
+    position: "center center"
   },
   {
     title: "强强对抗里的前三板",
     text: "发球、接发球和第一板上手，往往决定一分球的节奏。胶皮摩擦、底板反馈和落点控制都在这里体现。",
-    image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Mondial_Ping_-_Men%27s_Doubles_-_Semifinals_-_34.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/8/88/Mondial_Ping_-_Men%27s_Doubles_-_Semifinals_-_34.jpg",
+    position: "center center"
   },
   {
     title: "从第一支拍到进阶配置",
     text: "预算、手感、训练频率和技术阶段都会影响选择。合适的配置不只看贵不贵，更看是不是让你敢发力。",
-    image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Table_Tennis_racquet_and_ball_on_table_-_top_view.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/3/3d/Table_Tennis_racquet_and_ball_on_table_-_top_view.jpg",
+    position: "center center"
   },
   {
     title: "弧圈、快攻与相持能力",
     text: "弧圈型选手重视持球和旋转，快攻型选手看重速度与直接感，相持能力则来自底板支撑和胶皮稳定性。",
-    image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Wang_Hao_OQ_2012.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/0/08/Wang_Hao_OQ_2012.jpg",
+    position: "center 18%"
   },
   {
     title: "职业选手的器材语言",
     text: "同样是反胶，两面配置也可能完全不同。正手常追求旋转上限，反手更看重速度、借力和连续衔接。",
-    image: "https://upload.wikimedia.org/wikipedia/commons/0/04/AG_23_Table_Tennis_39.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/0/04/AG_23_Table_Tennis_39.jpg",
+    position: "center center"
   },
   {
     title: "球拍护理决定手感寿命",
     text: "清洁、保护膜、避热避潮和正确换胶，会让底板与胶皮保持更稳定的训练状态。",
-    image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Table_tennis_sandwich_rubber.jpg"
+    image: "https://upload.wikimedia.org/wikipedia/commons/0/0c/Table_tennis_sandwich_rubber.jpg",
+    position: "center center"
   }
 ];
 
@@ -318,7 +324,7 @@ function renderHome() {
   const dots = document.querySelector("#homeDots");
   carousel.innerHTML = homeSlides.map((slide, index) => `
     <article class="hero-slide" data-slide="${index}">
-      <img class="hero-photo" src="${slide.image}" alt="${slide.title}" />
+      <img class="hero-photo" src="${slide.image}" alt="${slide.title}" style="object-position: ${slide.position}" />
       <div class="hero-copy">
         <p class="eyebrow">Table Tennis</p>
         <h2>${slide.title}</h2>
